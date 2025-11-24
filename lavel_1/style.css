@@ -1,4 +1,4 @@
-h1{
+/*h1{
     color: blue;
 }
 p{
@@ -10,9 +10,33 @@ button{
 }
 
 body {
-    /* background-color:rgb(255,255,0);  */
-    /* use color picker from google  */
-       background-color:#e64e95; 
-    
+    background-color:rgb(255,255,0);  
+     use color picker from google  
+     
+       /*color prlate from google
+   */ 
+  
+
+*{
+    color: green;
+}
+/*h1{
+    color: purple;
+} */
+button{
+    color: chartreuse;
+    background-color: mediumorchid;
 }
 
+#heading1{
+    color: brown;
+}
+#heading2{
+    color:aquamarine;
+}
+#heading3{
+    color:chartreuse;
+}
+.myclass{
+    color: blue;
+}
