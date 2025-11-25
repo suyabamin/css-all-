@@ -1,0 +1,22 @@
+/* p{
+    text-align: center;
+}
+a{
+    text-decoration: none;
+}
+#one{
+    font-family:Arial, Helvetica, sans-serif;
+}
+#tow{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} */
+
+#one{
+    font-size: 25px;
+    line-height:normal;
+    /* text-transform: uppercase; */
+}
+
+#three{
+    font-size: 10px;
+}
